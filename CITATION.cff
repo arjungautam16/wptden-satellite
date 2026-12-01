@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "Self-assessing, sensor-noise-aware wavelet-packet denoising of multispectral satellite imagery (code)"
+authors:
+  - family-names: Gautam
+    given-names: Arjun
+    affiliation: "Department of Computer Science, Amrit Campus, Tribhuvan University, Kathmandu, Nepal"
+    orcid: "https://orcid.org/0009-0005-1554-7759"
+license: MIT
+date-released: 2026-12-01
+version: 1.0.0

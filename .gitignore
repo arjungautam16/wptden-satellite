@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+data/EuroSAT_MS*/
+data/raw/
+models/*.pth
+results/*.npz
+results/**/*.npz
+paper/*.tex
+paper/figs/*.pdf

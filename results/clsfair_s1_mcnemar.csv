@@ -1,0 +1,17 @@
+noise,level,vs,p_mcnemar
+awgn,25.0,Noisy,0.26493089646101
+awgn,25.0,PCA-DWT-ChenQian,0.6636238098144531
+awgn,25.0,Band-OldPaper-WPTfull-Bayes,1.0
+awgn,25.0,Band-FFDNet,0.5412561893463135
+awgn,50.0,Noisy,0.5966148958541453
+awgn,50.0,PCA-DWT-ChenQian,0.45825831964612007
+awgn,50.0,Band-OldPaper-WPTfull-Bayes,1.0
+awgn,50.0,Band-FFDNet,0.2295229434967041
+band,50.0,Noisy,0.8555355519056321
+band,50.0,PCA-DWT-ChenQian,0.720100131817162
+band,50.0,Band-OldPaper-WPTfull-Bayes,0.557197093963623
+band,50.0,Band-FFDNet,0.8388197422027588
+pg,4.0:10.0,Noisy,0.47312965989112854
+pg,4.0:10.0,PCA-DWT-ChenQian,0.7744140625
+pg,4.0:10.0,Band-OldPaper-WPTfull-Bayes,0.8145294189453125
+pg,4.0:10.0,Band-FFDNet,1.0

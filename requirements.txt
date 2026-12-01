@@ -1,0 +1,12 @@
+numpy>=2.0
+scipy>=1.11
+pandas>=2.0
+PyWavelets>=1.6
+scikit-image>=0.22
+matplotlib>=3.8
+bm3d==4.0.3
+bm4d==4.2.5
+torch>=2.2          # DnCNN / FFDNet baselines and the classification study (CPU is enough)
+rasterio>=1.3       # real Sentinel-2 experiment only
+pystac-client>=0.7  # real Sentinel-2 experiment only
+pytest>=7
